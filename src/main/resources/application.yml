@@ -1,0 +1,11 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: rikkei-logistics-audit-controller
+  main:
+    banner-mode: "off"
+
+logging:
+  config: classpath:logback-spring.xml
